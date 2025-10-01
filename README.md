@@ -1,6 +1,6 @@
 # 🚀 Automated Testing Framework Template
 
-[![Test Status](https://github.com/your-username/automated-testing-framework-template/actions/workflows/test-template.yml/badge.svg)](https://github.com/your-username/automated-testing-framework-template/actions/workflows/test-template.yml)
+[![Test Status](https://github.com/cbwinslow/automated-testing-framework-template/actions/workflows/test-template.yml/badge.svg)](https://github.com/cbwinslow/automated-testing-framework-template/actions/workflows/test-template.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 > **One-command testing setup for React/Next.js + Cloudflare Workers projects**
@@ -225,7 +225,7 @@ jobs:
 
 ```bash
 # Clone and setup
-git clone https://github.com/your-username/automated-testing-framework-template.git
+git clone https://github.com/cbwinslow/automated-testing-framework-template.git
 cd automated-testing-framework-template
 npm install
 npm test
@@ -245,8 +245,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📞 Support
 
 - 📖 **Documentation**: [TESTING.md](TESTING.md)
-- 🐛 **Issues**: [GitHub Issues](https://github.com/your-username/automated-testing-framework-template/issues)
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/your-username/automated-testing-framework-template/discussions)
+- 🐛 **Issues**: [GitHub Issues](https://github.com/cbwinslow/automated-testing-framework-template/issues)
+- 💬 **Discussions**: [GitHub Discussions](https://github.com/cbwinslow/automated-testing-framework-template/discussions)
 
 ---
 
