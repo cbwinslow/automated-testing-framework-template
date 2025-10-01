@@ -32,6 +32,14 @@ A comprehensive, automated testing framework that generates 20+ tests instantly 
 - **Coverage reports**: Codecov integration
 - **Security scanning**: Automated vulnerability checks
 
+### 🤖 AI-Powered Analysis
+- **CrewAI Orchestration**: Multi-agent AI analysis system
+- **Code Review**: Automated bug detection and improvement suggestions
+- **Documentation Generation**: AI-powered README and API docs
+- **Refactoring Analysis**: Complexity analysis and improvement recommendations
+- **Security Auditing**: Automated vulnerability assessment
+- **Architecture Review**: System design and scalability analysis
+
 ## 📦 Quick Start
 
 ### Use This Template
@@ -48,6 +56,28 @@ chmod +x setup.sh
 
 That's it! Your project now has comprehensive test coverage.
 
+### AI-Powered Analysis
+
+For advanced AI analysis, set up these secrets in your repository:
+
+```bash
+# OpenRouter API Key (for cloud AI models)
+OPENROUTER_API_KEY=your_openrouter_key
+
+# LocalAI Base URL (for local AI models)
+LOCALAI_BASE_URL=http://your-localai-server:8080
+```
+
+Then trigger AI analysis:
+
+```bash
+# Run comprehensive AI analysis
+gh workflow run crewai-orchestration.yml
+
+# Run AI code review on PR
+# (Automatically triggered on PR creation)
+```
+
 ### Manual Installation
 
 If you prefer manual setup:
@@ -59,6 +89,14 @@ If you prefer manual setup:
 - ✅ **Page Tests**: Content rendering, user workflows
 - ✅ **API Tests**: Endpoints, validation, error handling, security
 - ✅ **E2E Tests**: Complete user journeys across browsers
+
+### AI-Powered Analysis Suite
+- 🤖 **CrewAI Orchestration**: Multi-agent AI analysis system
+- 🔍 **Code Review**: Automated bug detection and security analysis
+- 📚 **Documentation**: AI-generated README and API documentation
+- 🔄 **Refactoring**: Complexity analysis and improvement suggestions
+- 🛡️ **Security Audit**: Automated vulnerability assessment
+- 🏗️ **Architecture Review**: System design and scalability analysis
 
 ### Example Generated Tests
 
@@ -158,15 +196,44 @@ Modify `test-automation-config.json`:
 
 ## 📊 CI/CD Integration
 
-### GitHub Actions Workflow
+### GitHub Actions Workflows
 
 The template includes automated workflows for:
 
+#### Core Testing
 - **Test Generation**: Auto-generates tests when code changes
 - **Multi-Node Testing**: Tests across Node.js versions
 - **Security Audits**: Automated vulnerability scanning
 - **Performance Testing**: Lighthouse CI integration
 - **Coverage Reports**: Codecov integration
+
+#### AI-Powered Analysis
+- **AI Code Review**: Automated code analysis on PRs
+- **CrewAI Orchestration**: Multi-agent AI analysis system
+- **Documentation Review**: AI-powered documentation generation
+- **Refactoring Analysis**: Automated improvement suggestions
+
+### Using AI Workflows
+
+#### Manual AI Analysis
+```bash
+# Trigger comprehensive AI analysis
+gh workflow run crewai-orchestration.yml
+
+# Run specific analysis types
+gh workflow run crewai-orchestration.yml -f analysis_type=security-audit
+gh workflow run crewai-orchestration.yml -f analysis_type=refactoring-analysis
+```
+
+#### Automatic AI Analysis
+- **On PR Creation**: AI code review automatically runs
+- **Weekly Schedule**: Comprehensive analysis every Monday
+- **Manual Trigger**: Run anytime via GitHub Actions
+
+#### AI Analysis Results
+- 📄 **Reports**: Generated in `ai-*.md` and `crewai-*.md` files
+- 💬 **PR Comments**: AI suggestions posted as PR comments
+- 📊 **Artifacts**: Analysis results saved for 30 days
 
 ### Example Workflow
 

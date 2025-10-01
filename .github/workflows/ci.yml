@@ -36,12 +36,32 @@ jobs:
       - name: Run accessibility tests
         run: npm run test:frontend -- --reporter=verbose
 
+      - name: AI Code Analysis (Node 18 only)
+        if: matrix.node-version == '18'
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          LOCALAI_BASE_URL: ${{ secrets.LOCALAI_BASE_URL }}
+        run: |
+          pip install requests
+          python .github/scripts/ai-code-review.py
+          python .github/scripts/ai-documentation-review.py
+
       - name: Upload coverage
         uses: codecov/codecov-action@v4
         if: matrix.node-version == '18'
         with:
           file: ./coverage/lcov.info
           fail_ci_if_error: false
+
+      - name: Upload AI Analysis Results
+        if: matrix.node-version == '18'
+        uses: actions/upload-artifact@v4
+        with:
+          name: ai-analysis-results-${{ matrix.node-version }}
+          path: |
+            ai-review-report.md
+            ai-documentation-review.md
+          retention-days: 30
 
   security-audit:
     runs-on: ubuntu-latest
